@@ -1,1 +1,1 @@
-Votre reservation est en attente.
+Votre reservation est confirmee par SMS.
